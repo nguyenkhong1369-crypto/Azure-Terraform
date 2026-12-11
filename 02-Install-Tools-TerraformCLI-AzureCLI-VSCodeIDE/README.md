@@ -27,7 +27,8 @@ unzip terraform_0.15.4_darwin_amd64.zip
 
 # Copy terraform binary to /usr/local/bin
 echo $PATH
-mv terraform /usr/local/bin
+sudo mkdir -p /usr/local/bin
+sudo mv terraform /usr/local/bin
 
 # Verify Version
 terraform version
@@ -38,6 +39,7 @@ rm -rf /usr/local/bin/terraform
 
 ## Step-03: MACOS: IDE for Terraform - VS Code Editor
 - [Microsoft Visual Studio Code Editor](https://code.visualstudio.com/download)
+- download version VSCode-darwin-x64 for intel i9
 - [Hashicorp Terraform Plugin for VS Code](https://marketplace.visualstudio.com/items?itemName=HashiCorp.terraform)
 - Configure [Course Github Repository](https://github.com/stacksimplify/hashicorp-certified-terraform-associate-on-azure) using VS Code Editor
 
