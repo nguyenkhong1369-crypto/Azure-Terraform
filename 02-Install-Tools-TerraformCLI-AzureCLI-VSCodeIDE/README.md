@@ -58,6 +58,7 @@ Error: python@3.8: the bottle needs the Apple Command Line Tools to be installed
   You can install them, if desired, with:
     xcode-select --install
 # Setup with python 3.12 for MacOS Intel i9
+Setup python3.12.10 version
 rm -rf ~/.azure-cli-venv
 /usr/local/bin/python3.12 -m venv ~/.azure-cli-venv
 ~/.azure-cli-venv/bin/python -m pip install --upgrade pip setuptools wheel
