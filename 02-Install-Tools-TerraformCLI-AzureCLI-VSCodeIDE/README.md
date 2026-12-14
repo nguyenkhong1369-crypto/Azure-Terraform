@@ -57,7 +57,13 @@ Observation: Verify images for reference in "image-reference" folder
 Error: python@3.8: the bottle needs the Apple Command Line Tools to be installed.
   You can install them, if desired, with:
     xcode-select --install
-
+# Setup with python 3.12 for MacOS Intel i9
+rm -rf ~/.azure-cli-venv
+/usr/local/bin/python3.12 -m venv ~/.azure-cli-venv
+~/.azure-cli-venv/bin/python -m pip install --upgrade pip setuptools wheel
+~/.azure-cli-venv/bin/pip install azure-cli
+# If error with PIP run install old pip support for version
+~/.azure-cli-venv/bin/pip install --only-binary=:all: azure-cli
 
 # AZ CLI Current Version (if installed)
 az --version
